@@ -14,6 +14,18 @@ For multi-sensor work, start with synchronized and rectified raw recordings. The
 
 A typical synchronized raw drive contains image_00 through image_03, velodyne_points and oxts directories, each with data and timestamp files. Keep the date-specific calibration text files alongside the drives.
 
+## Recording preflight
+
+Before opening the notebook, inspect a complete synchronized raw drive using the standard-library utility [inspect_drive.py](inspect_drive.py). Python 3.10 or later; no additional packages required.
+
+```bash
+python inspect_drive.py /path/to/2011_09_26/2011_09_26_drive_0005_sync
+```
+
+The report covers the four cameras, Velodyne and OXTS streams. It checks matching frame indices, nanosecond timestamp ordering, basic record formats and required rectified-camera and extrinsic calibration fields. Median sensor periods and timestamp offsets relative to image_02 are reported in milliseconds. Use `--calibration-dir` if the date-specific calibration is stored separately.
+
+This is a structural and timing inspection, not a sensor-calibration verification or a full image/point-cloud decoder. It rejects incomplete recordings; use the notebook for other KITTI collections. Run `python -m unittest discover -s tests -v` to test the utility against small synthetic recordings.
+
 ## Local setup
 
 ```sh
