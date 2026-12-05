@@ -50,3 +50,23 @@ This is a suggested exploratory environment, not a reconstruction of the origina
 ## References and use
 
 Geiger, Lenz and Urtasun, *Are we ready for autonomous driving? The KITTI vision benchmark suite*, CVPR 2012. See the [official benchmark](https://www.cvlibs.net/datasets/kitti/) for task-specific citation requirements and data terms. Dataset files are not distributed as a separate download in this repository; embedded notebook outputs are historical examples. No standalone code licence is currently provided.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
+## Citation
+
+Cite the tutorial or recording inspector if you reuse its material or implementation. Cite the original KITTI benchmark independently, following the official dataset's citation requirements. Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@software{asgharpoor2026kittitutorial,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{KITTI Dataset Tutorial and Synchronized Raw Recording Inspector}},
+  year = {2026},
+  url = {https://github.com/Armanasq/kitti-dataset-tutorial},
+  note = {Computer software; specify the revision used}
+}
+```
